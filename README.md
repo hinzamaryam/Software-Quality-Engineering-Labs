@@ -1,3 +1,17 @@
+Software Quality Engineering Labs
+
+Course: Software Quality Engineering
+
+Student Name: Hinza Maryam
+
+Student ID: CSC-23F-112
+
+Semester: 7th Semester
+
+Section: CS7B
+
+Instructor: Hassan Raza
+
 # Output edition
 
 This copy includes actual recorded evidence for **39 primary activities**:
